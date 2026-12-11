@@ -1,0 +1,39 @@
+; Engine configuration file.
+; Simba VR Activity - a small VR activity tracker for Meta Quest.
+
+config_version=5
+
+[application]
+
+config/name="Simba VR Activity"
+config/description="Track head and hand movement in VR: time, distance, calories, score."
+run/main_scene="res://main.tscn"
+config/features=PackedStringArray("4.7", "Mobile")
+config/quit_on_go_back=false
+
+[display]
+
+window/size/viewport_width=1024
+window/size/viewport_height=768
+window/handheld/orientation=4
+window/vsync/vsync_mode=1
+
+[rendering]
+
+renderer/rendering_method="mobile"
+renderer/rendering_method.mobile="mobile"
+anti_aliasing/quality/msaa_3d=0
+anti_aliasing/quality/msaa_2d=0
+environment/defaults/default_clear_color=Color(0.07, 0.09, 0.12, 1)
+lights_and_shadows/directional_shadow/soft_shadow_filter_quality=0
+textures/default_filters/anisotropic_filtering_level=0
+textures/vram_compression/import_etc2_astc=true
+
+[xr]
+
+openxr/enabled=true
+shaders/enabled=true
+
+[input_devices]
+
+pointing/emulate_touch_from_mouse=false

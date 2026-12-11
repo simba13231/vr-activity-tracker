@@ -1,0 +1,9 @@
+.godot/
+build/
+dist/
+*.apk
+*.aab
+*.idsig
+*.import
+openxr_action_map.tres
+export_credentials.cfg
